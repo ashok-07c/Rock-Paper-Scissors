@@ -1,0 +1,60 @@
+*{
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1{
+    background-color: #081b31;
+    color: #ffff;
+    height: 50px;
+    line-height: 50px;
+}
+img{
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+.choice{
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 175px;
+    height: 175px;
+}
+.choice:hover{
+    border: 4px solid #081b31;
+}
+.scores{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+.player{
+    font-size: 20px;
+}
+#uscore,#cscore{
+    font-size: 30px;
+}
+.msgs{
+    margin-top: 30px;
+}
+.msg{
+    background-color: #081b31;
+    height: 30px;
+    line-height: 30px;
+    color: #ffff;
+    padding: 10px;
+    border-radius: 10px;
+}
